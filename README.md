@@ -1,6 +1,6 @@
 # Hola, soy Ignacio
 
-Data Analyst. Convierto datos en decisiones y automatizo tareas con IA: dashboards que responden una pregunta concreta, modelos que se comparan contra una referencia simple y asistentes de IA que muestran cuánto aciertan.
+Data Analyst. Analizo datos públicos argentinos y construyo modelos y buscadores que muestran cuánto aciertan.
 
 **Portfolio:** https://nachomuesa.github.io
 
