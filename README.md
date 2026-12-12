@@ -22,7 +22,7 @@ Todos usan datos públicos (INDEC, InfoLEG, Buenos Aires Data) con la fuente y l
 
 ## Herramientas que uso en estos proyectos
 
-Python (pandas, NumPy, scikit-learn, onnxruntime) · Embeddings y búsqueda semántica · Plotly · Power BI (DAX, Deneb) · Astro · GitHub Actions y GitHub Pages
+Python (pandas, NumPy, scikit-learn, onnxruntime) · Embeddings y búsqueda semántica · Plotly · Astro · GitHub Actions y GitHub Pages
 
 ## Contacto
 
