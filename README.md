@@ -26,6 +26,4 @@ Todos usan datos públicos (INDEC, InfoLEG, Buenos Aires Data) con la fuente y l
 
 Python (pandas, NumPy, scikit-learn, onnxruntime) · Embeddings y búsqueda semántica · Plotly · Astro · GitHub Actions y GitHub Pages
 
-## Contacto
-
-Escríbeme por [GitHub](https://github.com/NachoMuesa).
+<!-- TODO(Ignacio): agrega el email o el LinkedIn que quieras publicar. -->
