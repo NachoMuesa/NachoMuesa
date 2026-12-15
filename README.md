@@ -11,6 +11,10 @@
 </p>
 
 <p align="center">
+  <em>In English:</em> I'm Ignacio Muesa, a BI Developer at Banco de Córdoba in Córdoba, Argentina. I work with data, BI and AI agents. I built three projects with Argentine public data to show how I work: the question comes first, the source is stated, a metric is measured and the failures are shown.
+</p>
+
+<p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/divisor-oscuro.svg">
     <img src="assets/divisor-claro.svg" alt="" width="100%">
